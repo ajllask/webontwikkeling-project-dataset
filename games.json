@@ -2,7 +2,7 @@
     {
         "id":"ZEL-001",
         "name": "The Legend of Zelda: A Link Between Worlds",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/imacg3.webp",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/games-images/alinkbetweenworlds.jpg",
         "EUReleaseDate": "November 22, 2013",
         "director": "Hiromasa Shikata",
         "description": "The Legend of Zelda: A Link Between Worlds introduces an all-new set of puzzles and dungeons! This time, Link can move across walls as if he were painted on them. This changes your point of view completely, allowing you to think in a new dimension and solve a fresh set of puzzles.",
@@ -23,7 +23,7 @@
     {
         "id":"ZEL-002",
         "name": "The Legend of Zelda: The Wind Waker",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/imacg4.jpg",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/tehwindwaker.jpg",
         "EUReleaseDate": "May 2, 2003",
         "director": "Eiji Aonuma",
         "description": "This epic Legend of Zelda adventure begins with our hero in the midst of a family crisis. Link's peaceful life on a tiny island is shattered one fateful day when his beloved sister is snatched by a huge, menacing bird. Naturally, the sword and shield-wielding hero follows in hot pursuit. His search sets in motion an epic adventure across strange lands and high seas, as Link searches for clues to his sister's whereabouts.",
@@ -44,7 +44,7 @@
     {
         "id":"ZEL-003",
         "name": "The Legend of Zelda: Breath of the Wild",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ibookg3.jpg",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/breathofthewild.jpg",
         "EUReleaseDate": "March 3, 2017",
         "director": "Hidemaro Fujibayashi",
         "description": "Explore the landscape of Hyrule any way you like. Climb up towers and mountain peaks in search of new destinations, and use a mysterious tablet called the Sheikah Slate to view a map of Hyrule and scope out points of interest.",
@@ -65,7 +65,7 @@
     {
         "id":"ZEL-004",
         "name": "The Legend of Zelda: Ocarina of Time",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/Power_mac_g4_cube.png",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/ocarinaoftime.jpg",
         "EUReleaseDate": "December 11, 1998",
         "director": "Eiji Aonuma",
         "description": "Join legendary hero Link as he journeys across Hyrule, and even through time, to thwart the plans of Ganondorf. Wield incredible weapons and items, battle ferocious bosses, and solve brain-teasing puzzles in this fan-favourite chapter from the series, The Legend of Zelda.",
@@ -86,7 +86,7 @@
     {
         "id":"ZEL-005",
         "name": "The Legend of Zelda: Twilight Princess",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/cinemadisplay.jpg",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/twilightprincess.jpg",
         "EUReleaseDate": "December 8, 2006",
         "director": "Eiji Aonuma",
         "description": "When an evil darkness enshrouds the land of Hyrule, a young farm boy named Link must awaken the hero - and the animal - within! In The Legend of Zelda: Twilight Princess, Link’s life takes a sudden and dramatic turn. Raised to be a wrangler, looking after the farm’s animals, Link’s adventure begins when he is ordered by the mayor to attend the Hyrule Summit. As he sets off, he is oblivious to the dark fate which has descended upon the kingdom.",
@@ -107,7 +107,7 @@
     {
         "id":"ZEL-006",
         "name": "The Legend of Zelda: Skyward Sword",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ipodclassic.webp",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/skywardsword.png",
         "EUReleaseDate": "November 18, 2011",
         "director": "Hidemaro Fujibayashi",
         "description": "One of the most storied franchises in history soars to new heights. The Legend of Zelda: Skyward Sword shakes up the tried-and-true adventure game formula and marks a turning point for the franchise. The introduction of full motion controls enabled by Wii MotionPlus technology synchronises player movements with Link's actions while offering the most intuitive play control of any game in the series to date.",
@@ -128,7 +128,7 @@
     {
         "id":"ZEL-007",
         "name": "The Legend of Zelda: Spirit Tracks",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/iphone5c.webp",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/spirittracks.jpg",
         "EUReleaseDate": "December 11, 2009",
         "director": "Daiki Iwamoto",
         "description": "All aboard for adventure as Link sets off on a quest to restore the spirit tracks and keep an ancient demon locked away. Take control of your own train as you explore the vast land by rail. As the conductor you plan the route, set the speed and watch out for enemies and obstacles, clearing the path with the powerful built-in cannon.",
@@ -149,7 +149,7 @@
     {
         "id":"ZEL-008",
         "name": "The Legend of Zelda: The Minish Cap",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ipadair4thgen.webp",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/theminishcap.png",
         "EUReleaseDate": "November 12, 2004",
         "director": "Hidemaro Fujibayashi",
         "description": "This classic Zelda adventure sees the heroic Link embarking on one of his strangest journeys yet. With the help of the wondrous Minish Cap, the brave adventurer can shrink down to microscopic dimensions - a talent that will prove essential as Link attempts to locate Kinstone fragments and save the Minish people from disaster!",
@@ -170,7 +170,7 @@
     {
         "id":"ZEL-009",
         "name": "The Legend of Zelda: Link's Awakening",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/airpodsmax.jpg",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/linksawakening.png",
         "EUReleaseDate": "December 1, 1993",
         "director": "Takashi Tezuka",
         "description": "The Legend of Zelda: Link’s Awakening is a quirky, storybook-cute adventure where Link washes up on mysterious Koholint Island—no Hyrule, no Zelda, and no Ganon in sight—and has to gather eight musical instruments to wake the Wind Fish and get home.",
@@ -191,7 +191,7 @@
     {
         "id":"ZEL-010",
         "name": "The Legend of Zelda",
-        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/airportbasestationgraphite.jpg",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/thelegendofzelda.png",
         "EUReleaseDate": "November 15, 1987",
         "director": "Shigeru Miyamoto",
         "description": "The Legend of Zelda  is the first game it's series. It is set in the fantasy land of Hyrule and centers on an elf-like boy named Link, who aims to collect the eight fragments of the Triforce of Wisdom to rescue Princess Zelda from Ganon.[10] The player controls Link from a top-down perspective and navigates the overworld and dungeons, collecting weapons, defeating enemies and uncovering secrets.",
@@ -206,6 +206,27 @@
             "type": "Video game console peripheral",
             "releaseYear": 1986,            
             "predecessors": ["Family Computer"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-011",
+        "name": "Hyrule Warriors",
+        "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/games-images/thelegendofzelda.png",
+        "EUReleaseDate": "September 19, 2014",
+        "director": "Masaki Furusawa",
+        "description": "The delicate balance of the Triforce has been disrupted, and Hyrule Kingdom is once again being torn apart by a dark power, this time led by Cia - The Dark Sorceress. Now it’s up to the legendary hero Link to face hordes of enemies and find the missing Princess Zelda.",
+        "topdown": true,
+        "tags": ["multiple timelines", "Lana", "sorceress"],
+        "entryNumber": 10,
+        "metacriticScore": 76,
+        "writers": ["Hiroyuki Numoto", "Junpei Numoto"],
+        "gameConsole": {
+            "id": "CON-WIIU",
+            "name": "The Wii U",
+            "type": "Home video game console",
+            "releaseYear": 2012,            
+            "predecessors": ["Wii"],
             "discontinued": true
         }
     }

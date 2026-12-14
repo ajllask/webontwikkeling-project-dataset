@@ -2,6 +2,7 @@
     {
         "id": "CON-3DS",
             "name": "Nintendo 3DS",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/nintendo3ds.jpg",
             "type": "Dual-Screen Handheld Game Console",
             "releaseYear": 2011,            
             "predecessors": ["Nintendo DS", "Nintendo DS Lite", "Nintendo DSi"],
@@ -10,6 +11,7 @@
     {
         "id": "CON-GAMECUBE",
             "name": "GameCube",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/gamecube.jpg",
             "type": "Home video game console",
             "releaseYear": 2001,            
             "predecessors": ["Nintendo 64", "Super Nintendo Entertainment System", "Nintendo Entertainment System"],
@@ -18,6 +20,7 @@
     {
         "id": "CON-DS",
             "name": "Nintendo DS",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/nintendoDS.png",
             "type": "Dual-Screen Handheld Game Console",
             "releaseYear": 2004,            
             "predecessors": ["Game Boy Advance", "Game Boy Color", "Game Boy"],
@@ -26,6 +29,7 @@
     {
         "id": "CON-GBADVANCE",
             "name": "Game Boy Advance",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/gameboyadvance.png",
             "type": "Handheld game console",
             "releaseYear": 2001,            
             "predecessors": ["Game Boy Color", "Game Boy"],
@@ -34,6 +38,7 @@
     {
         "id": "CON-SWITCH",
             "name": "Nintendo Switch",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/nintendoswitch.jpg",
             "type": "Handheld video game console",
             "releaseYear": 2017,            
             "predecessors": ["Wii U", "Nintendo 3DS", "Nintendo DS"],
@@ -42,6 +47,7 @@
     {
         "id": "CON-N64",
             "name": "Nintendo 64",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/n64.jpg",
             "type": "Home video game console",
             "releaseYear": 1996,            
             "predecessors": ["Super Nintendo Entertainment System", "Nintendo Entertainment System"],
@@ -50,6 +56,7 @@
     {
         "id": "CON-WII",
             "name": "The Wii",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/Wii.png",
             "type": "Home video game console",
             "releaseYear": 2006,            
             "predecessors": ["GameCube", "Nintendo 64", "Super Nintendo Entertainment System"],
@@ -58,6 +65,7 @@
     {
         "id": "CON-GAMEBOY",
             "name": "Game Boy",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/gameboy.png",
             "type": "Handheld game console",
             "releaseYear": 1989,            
             "predecessors": ["Game & Watch", "Computer Mah-Jong Yakuman"],
@@ -66,9 +74,19 @@
     {
         "id": "CON-FAMICOM",
             "name": "Family Computer Disk System",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/famicomdisk.png",
             "type": "Video game console peripheral",
             "releaseYear": 1986,            
             "predecessors": ["Family Computer"],
+            "discontinued": true
+    },
+    {
+        "id": "CON-WIIU",
+            "name": "The Wii U",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/famicom.png",
+            "type": "Home video game console",
+            "releaseYear": 1983,            
+            "predecessors": ["Wii"],
             "discontinued": true
     }
 
