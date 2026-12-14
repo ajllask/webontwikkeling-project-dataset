@@ -1,0 +1,213 @@
+[
+    {
+        "id":"ZEL-001",
+        "name": "The Legend of Zelda: A Link Between Worlds",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/imacg3.webp",
+        "EUReleaseDate": "November 22, 2013",
+        "director": "Hiromasa Shikata",
+        "description": "The Legend of Zelda: A Link Between Worlds introduces an all-new set of puzzles and dungeons! This time, Link can move across walls as if he were painted on them. This changes your point of view completely, allowing you to think in a new dimension and solve a fresh set of puzzles.",
+        "topdown": true,
+        "tags": ["wall paintings", "Lorule", "sages"],
+        "entryNumber": 9,
+        "metacriticScore": 91,
+        "writers": ["Tatsuya Hishida", "Mari Shirakawa"],
+        "gameConsole": {
+            "id": "CON-3DS",
+            "name": "Nintendo 3DS",
+            "type": "Dual-Screen Handheld Game Console",
+            "releaseYear": 2011,            
+            "predecessors": ["Nintendo DS", "Nintendo DS Lite", "Nintendo DSi"],
+            "discontinued": true
+        }         
+    },
+    {
+        "id":"ZEL-002",
+        "name": "The Legend of Zelda: The Wind Waker",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/imacg4.jpg",
+        "EUReleaseDate": "May 2, 2003",
+        "director": "Eiji Aonuma",
+        "description": "This epic Legend of Zelda adventure begins with our hero in the midst of a family crisis. Link's peaceful life on a tiny island is shattered one fateful day when his beloved sister is snatched by a huge, menacing bird. Naturally, the sword and shield-wielding hero follows in hot pursuit. His search sets in motion an epic adventure across strange lands and high seas, as Link searches for clues to his sister's whereabouts.",
+        "topdown": false,
+        "tags": ["sailing", "King of Red Lions", "Tetra"],
+        "entryNumber": 4,
+        "metacriticScore": 96,
+        "writers": ["Mitsuhiro Takano", "Hajime Takahashi"],
+        "gameConsole": {
+            "id": "CON-GAMECUBE",
+            "name": "GameCube",
+            "type": "Home video game console",
+            "releaseYear": 2001,            
+            "predecessors": ["Nintendo 64", "Super Nintendo Entertainment System", "Nintendo Entertainment System"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-003",
+        "name": "The Legend of Zelda: Breath of the Wild",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ibookg3.jpg",
+        "EUReleaseDate": "March 3, 2017",
+        "director": "Hidemaro Fujibayashi",
+        "description": "Explore the landscape of Hyrule any way you like. Climb up towers and mountain peaks in search of new destinations, and use a mysterious tablet called the Sheikah Slate to view a map of Hyrule and scope out points of interest.",
+        "topdown": false,
+        "tags": ["Calamity Ganon", "Divine Beasts", "amnesia", "post-apocalyptic"],
+        "entryNumber": 10,
+        "metacriticScore": 97,
+        "writers": ["Akihito Toda", "Naoki Mori"],
+        "gameConsole": {
+            "id": "CON-SWITCH",
+            "name": "Nintendo Switch",
+            "type": "Handheld video game console",
+            "releaseYear": 2017,            
+            "predecessors": ["Wii U", "Nintendo 3DS", "Nintendo DS"],
+            "discontinued": false
+        }
+    },
+    {
+        "id":"ZEL-004",
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/Power_mac_g4_cube.png",
+        "EUReleaseDate": "December 11, 1998",
+        "director": "Eiji Aonuma",
+        "description": "Join legendary hero Link as he journeys across Hyrule, and even through time, to thwart the plans of Ganondorf. Wield incredible weapons and items, battle ferocious bosses, and solve brain-teasing puzzles in this fan-favourite chapter from the series, The Legend of Zelda.",
+        "topdown": false,
+        "tags": ["time travel", "Triforce", "child Link", "adult Link"],
+        "entryNumber": 3,
+        "metacriticScore": 99,
+        "writers": ["Toru Osawa", "Kensuke Tanabe"],
+        "gameConsole": {
+            "id": "CON-N64",
+            "name": "Nintendo 64",
+            "type": "Home video game console",
+            "releaseYear": 1996,            
+            "predecessors": ["Super Nintendo Entertainment System", "Nintendo Entertainment System"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-005",
+        "name": "The Legend of Zelda: Twilight Princess",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/cinemadisplay.jpg",
+        "EUReleaseDate": "December 8, 2006",
+        "director": "Eiji Aonuma",
+        "description": "When an evil darkness enshrouds the land of Hyrule, a young farm boy named Link must awaken the hero - and the animal - within! In The Legend of Zelda: Twilight Princess, Link’s life takes a sudden and dramatic turn. Raised to be a wrangler, looking after the farm’s animals, Link’s adventure begins when he is ordered by the mayor to attend the Hyrule Summit. As he sets off, he is oblivious to the dark fate which has descended upon the kingdom.",
+        "topdown": false,
+        "tags": ["twilight realm", "Midna", "wolf transformation", "Zant"],
+        "entryNumber": 6,
+        "metacriticScore": 95,
+        "writers": ["Aya Kyogoku", "Takayuki Ikkaku", "Mitsuhiro Takano", "Eiji Aonuma"],
+        "gameConsole": {
+            "id": "CON-WII",
+            "name": "The Wii",
+            "type": "Home video game console",
+            "releaseYear": 2006,            
+            "predecessors": ["GameCube", "Nintendo 64", "Super Nintendo Entertainment System"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-006",
+        "name": "The Legend of Zelda: Skyward Sword",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ipodclassic.webp",
+        "EUReleaseDate": "November 18, 2011",
+        "director": "Hidemaro Fujibayashi",
+        "description": "One of the most storied franchises in history soars to new heights. The Legend of Zelda: Skyward Sword shakes up the tried-and-true adventure game formula and marks a turning point for the franchise. The introduction of full motion controls enabled by Wii MotionPlus technology synchronises player movements with Link's actions while offering the most intuitive play control of any game in the series to date.",
+        "topdown": false,
+        "tags": ["Skyloft", "origin", "Fi", "birds"],
+        "entryNumber": 8,
+        "metacriticScore": 93,
+        "writers": ["Naoki Mori", "Hidemaro Fujibayashi"],
+        "gameConsole": {
+            "id": "CON-WII",
+            "name": "The Wii",
+            "type": "Home video game console",
+            "releaseYear": 2006,            
+            "predecessors": ["GameCube", "Nintendo 64", "Super Nintendo Entertainment System"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-007",
+        "name": "The Legend of Zelda: Spirit Tracks",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/iphone5c.webp",
+        "EUReleaseDate": "December 11, 2009",
+        "director": "Daiki Iwamoto",
+        "description": "All aboard for adventure as Link sets off on a quest to restore the spirit tracks and keep an ancient demon locked away. Take control of your own train as you explore the vast land by rail. As the conductor you plan the route, set the speed and watch out for enemies and obstacles, clearing the path with the powerful built-in cannon.",
+        "topdown": true,
+        "tags": ["train", "Malladus", "Zelda as a spirit", "Tower of Spirits"],
+        "entryNumber": 7,
+        "metacriticScore": 87,
+        "writers": ["Eiji Aonuma", "Daiki Iwamoto"],
+        "gameConsole": {
+            "id": "CON-DS",
+            "name": "Nintendo DS",
+            "type": "Dual-Screen Handheld Game Console",
+            "releaseYear": 2004,            
+            "predecessors": ["Game Boy Advance", "Game Boy Color", "Game Boy"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-008",
+        "name": "The Legend of Zelda: The Minish Cap",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/ipadair4thgen.webp",
+        "EUReleaseDate": "November 12, 2004",
+        "director": "Hidemaro Fujibayashi",
+        "description": "This classic Zelda adventure sees the heroic Link embarking on one of his strangest journeys yet. With the help of the wondrous Minish Cap, the brave adventurer can shrink down to microscopic dimensions - a talent that will prove essential as Link attempts to locate Kinstone fragments and save the Minish people from disaster!",
+        "topdown": true,
+        "tags": ["shrinking", "Minish", "Vaati", "Picori Blade"],
+        "entryNumber": 5,
+        "metacriticScore": 89,
+        "writers": ["Hidemaro Fujibayashi", "Keiji Fujibayashi"],
+        "gameConsole": {
+            "id": "CON-GBADVANCE",
+            "name": "Game Boy Advance",
+            "type": "Handheld game console",
+            "releaseYear": 2001,            
+            "predecessors": ["Game Boy Color", "Game Boy"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-009",
+        "name": "The Legend of Zelda: Link's Awakening",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/airpodsmax.jpg",
+        "EUReleaseDate": "December 1, 1993",
+        "director": "Takashi Tezuka",
+        "description": "The Legend of Zelda: Link’s Awakening is a quirky, storybook-cute adventure where Link washes up on mysterious Koholint Island—no Hyrule, no Zelda, and no Ganon in sight—and has to gather eight musical instruments to wake the Wind Fish and get home.",
+        "topdown": true,
+        "tags": ["dream world", "Koholint Island", "shipwreck", "Wind Fish"],
+        "entryNumber": 2,
+        "metacriticScore": 90,
+        "writers": ["Yoshiaki Koizumi", "Kensuke Tanabe"],
+        "gameConsole": {
+            "id": "CON-GAMEBOY",
+            "name": "Game Boy",
+            "type": "Handheld game console",
+            "releaseYear": 1989,            
+            "predecessors": ["Game & Watch", "Computer Mah-Jong Yakuman"],
+            "discontinued": true
+        }
+    },
+    {
+        "id":"ZEL-010",
+        "name": "The Legend of Zelda",
+        "imageURL": "https://raw.githubusercontent.com/ajllaskenderoski16-hub/webontwikkeling-project-dataset/main/products-images/airportbasestationgraphite.jpg",
+        "EUReleaseDate": "November 15, 1987",
+        "director": "Shigeru Miyamoto",
+        "description": "The Legend of Zelda  is the first game it's series. It is set in the fantasy land of Hyrule and centers on an elf-like boy named Link, who aims to collect the eight fragments of the Triforce of Wisdom to rescue Princess Zelda from Ganon.[10] The player controls Link from a top-down perspective and navigates the overworld and dungeons, collecting weapons, defeating enemies and uncovering secrets.",
+        "topdown": true,
+        "tags": ["original Zelda", "Hyrule", "Triforce of Wisdom", "Ganon"],
+        "entryNumber": 1,
+        "metacriticScore": 84,
+        "writers": ["Takashi Tezuka", "Keiji Terui"],
+        "gameConsole": {
+            "id": "CON-FAMICOM",
+            "name": "Family Computer Disk System",
+            "type": "Video game console peripheral",
+            "releaseYear": 1986,            
+            "predecessors": ["Family Computer"],
+            "discontinued": true
+        }
+    }
+    
+]
