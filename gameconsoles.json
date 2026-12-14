@@ -83,7 +83,7 @@
     {
         "id": "CON-WIIU",
             "name": "The Wii U",
-            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/famicom.png",
+            "imageURL": "https://raw.githubusercontent.com/ajllask/webontwikkeling-project-dataset/refs/heads/main/gameconsoles-images/wiiu.png",
             "type": "Home video game console",
             "releaseYear": 1983,            
             "predecessors": ["Wii"],
